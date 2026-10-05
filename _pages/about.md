@@ -9,7 +9,8 @@ redirect_from:
   - /home/
   - /home.html
 ---
-I am an atmospheric scientist specializing in emission inventory development, air quality modeling, and satellite data analysis. Currently, as a Research Associate at Baylor University, I have developed the Process-Based On-Road Emissions for California (POREC) dataset—a high-resolution (1 km, hourly) emission inventory created by coupling EMFAC and ESTA. POREC provides the first fine-scale mapping of California's on-road pollution that explicitly isolates non-exhaust emissions—specifically brake and tire wear (BTW)—alongside exhaust and evaporative processes to enable precise air quality modeling and health risk assessments using WRF-Chem.
+I am an atmospheric scientist specializing in emission inventory development, air quality modeling, and satellite data analysis. Currently, as a Research Associate at Baylor University, I have 
+developed the high-resolution (1km) emission inventory using the U.S. EPA emission modeling platform, including the SMOKE and MOVES models. I also developed the Process-Based On-Road Emissions for California (POREC) dataset - a high-resolution (1 km, hourly) emission inventory created by coupling California-specific EMFAC and ESTA models. POREC provides the first fine-scale mapping of California's on-road pollution that explicitly isolates non-exhaust emissions—specifically brake and tire wear (BTW)—alongside exhaust and evaporative processes, enabling precise air quality modeling and health risk assessments using WRF-Chem.
 
 My previous work at NASA's Jet Propulsion Laboratory (JPL) within the Tropospheric Composition Group introduced the Trace Gas Atmospheric River (TGAR) framework to track long-range pollution transport during extreme events using CrIS satellite observations, reanalysis datasets (TCR-2, MOMO-Chem), and in-situ data. 
 
